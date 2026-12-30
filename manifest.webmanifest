@@ -1,0 +1,23 @@
+{
+  "name": "뷰티샵",
+  "short_name": "뷰티샵",
+  "description": "서울 25개구 네일·속눈썹·경락 가격과 첫방문·시즌 혜택을 한눈에 비교해요",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#262629",
+  "theme_color": "#262629",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
